@@ -1,0 +1,14 @@
+import PackageDescription
+
+let package = Package(name: "json-c",
+                      platforms: [.iOS(.v13)],
+                      products: [
+                        .library(name: "json-c", targets: ["json-c"]),
+                      ],
+                      targets: [
+                        .binaryTarget(
+                            name: "json-c",
+                            url: "https://",
+                            checksum: "32983508ec0d6cf15b26db2de8ff021d1f70250bbb60f8f7654d0f1e5a2e9c48"
+                        )
+                      ])

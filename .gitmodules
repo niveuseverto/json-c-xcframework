@@ -1,0 +1,6 @@
+[submodule "json-c"]
+	path = json-c
+	url = https://github.com/json-c/json-c.git
+[submodule "ios-cmake"]
+	path = ios-cmake
+	url = https://github.com/leetal/ios-cmake.git
